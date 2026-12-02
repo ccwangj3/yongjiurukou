@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ccwangj3.github.io/yongjiurukou/sitemap.xml
